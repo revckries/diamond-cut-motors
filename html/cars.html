@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiamondCut Motors — Cars Collection</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="preload" as="image" href="../assets/startPage/cars.webp" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>if(localStorage.getItem('dcm-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}</script>
+    <link rel="stylesheet" href="../css/shared/base.css">
+    <link rel="stylesheet" href="../css/shared/animations.css">
+    <link rel="stylesheet" href="../css/shared/navbar.css">
+    <link rel="stylesheet" href="../css/shared/brands.css">
+    <link rel="stylesheet" href="../css/shared/footer.css">
+    <link rel="stylesheet" href="../css/pages/cars.css">
+</head>
+<body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="home.html" class="brand-lockup" aria-label="DiamondCut Motors Home">
+                <img src="../assets/logo.webp" alt="DiamondCut Motors logo" class="brand-lockup__logo" decoding="async">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">DiamondCut</span>
+                    <span class="brand-lockup__sub">Motors</span>
+                </span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="cars.html">Cars Collection</a>
+                <a href="showroom.html">Showroom</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="theme-switch" role="group" aria-label="Color theme">
+                    <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                        <span>Light</span>
+                    </button>
+                    <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        <span>Dark</span>
+                    </button>
+                </div>
+                <a href="register.html" class="btn-signin">Sign In</a>
+                <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navDrawer">
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+    <nav class="nav-drawer" id="navDrawer" aria-label="Mobile navigation" aria-hidden="true">
+        <span class="nav-drawer__label">Navigation</span>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cars.html">Cars Collection</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+        </ul>
+        <div class="nav-drawer__theme">
+            <span class="nav-drawer__theme-label">Appearance</span>
+            <div class="theme-switch theme-switch--surface" role="group" aria-label="Color theme">
+                <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <span>Light</span>
+                </button>
+                <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <span>Dark</span>
+                </button>
+            </div>
+        </div>
+        <div class="nav-drawer__footer">
+            <a href="register.html" class="nav-drawer__signin">Sign In / Client Portal</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <img src="../assets/startPage/cars.webp" alt="Matte dark Audi R8 coupe on a mountain curve" class="background-image" data-parallax="0.28" fetchpriority="high" decoding="async">
+            <div class="hero-text" data-hero-fade>
+                <span class="hero-eyebrow hero-animate">Curated Inventory</span>
+                <h1 class="hero-animate hero-animate--delay-1">Cars Collection</h1>
+                <p class="hero-animate hero-animate--delay-2">Explore Our Collection, Ignite Your Drive</p>
+            </div>
+            <a href="#brands" class="scroll-cue" aria-label="Scroll to content">
+                <span>Scroll</span>
+                <span class="scroll-cue__line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <section class="carsCollec" id="brands">
+            <div class="section-container">
+                <div class="carsCollec-header" data-reveal="fade-up">
+                    <span class="section-eyebrow">Global Partners</span>
+                    <h2>Our Premium Brand</h2>
+                </div>
+                <div class="brands" data-reveal-stagger="45">
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/bentley.webp" alt="Bentley" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/audi.webp" alt="Audi" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/mercedes.webp" alt="Mercedes-Benz" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/bmw.webp" alt="BMW" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/ford.webp" alt="Ford" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/tesla.webp" alt="Tesla" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/porsche.webp" alt="Porsche" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="more-brands-collapse" id="moreBrands" aria-hidden="true">
+                    <div class="more-brands-collapse__inner">
+                        <div class="more-brands">
+                            <div class="brand-box"><img src="../assets/car logo/ferrari.webp" alt="Ferrari" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/licoln.webp" alt="Lincoln" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/jaguar.webp" alt="Jaguar" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/lamborghini.webp" alt="Lamborghini" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/aston martin.webp" alt="Aston Martin" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/rolls royce.webp" alt="Rolls-Royce" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/volkswagen.webp" alt="Volkswagen" loading="lazy" decoding="async"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="brands-toggle-wrap">
+                    <button type="button" class="toggle-brands-btn" aria-expanded="false" aria-controls="moreBrands">
+                        <span class="toggle-brands-btn__label">Show More Brands</span>
+                        <span class="toggle-brands-btn__icon" aria-hidden="true">▼</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="vehicles-section">
+            <div class="section-container">
+                <div class="vehicle-category" data-reveal="fade-up">
+                    <div class="vehicle-category__header">
+                        <div>
+                            <span class="section-eyebrow">Brand New Arrivals</span>
+                            <h2>New Vehicles</h2>
+                        </div>
+                        <div class="slider-controls">
+                            <button type="button" class="slider-btn prev" data-slider="new" data-dir="-1" aria-label="Previous new vehicles">&#10094;</button>
+                            <span class="slider-counter" data-slider-counter="new">1 / 5</span>
+                            <button type="button" class="slider-btn next" data-slider="new" data-dir="1" aria-label="Next new vehicles">&#10095;</button>
+                        </div>
+                    </div>
+                    <div class="slider-container" data-slider-container="new">
+                        <div class="slider" data-slider="new">
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Lexus" data-model="NX 350h Luxury" data-price="$42,655" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/nx 350h lexus.webp" alt="Lexus NX 350h Luxury" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Lexus</p>
+                                        <p class="price">$42,655</p>
+                                        <p class="model">NX 350h Luxury</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Lexus" data-model="RX 350h Luxury" data-price="$63,986" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/rx 350h lexus.webp" alt="Lexus RX 350h Luxury" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Lexus</p>
+                                        <p class="price">$63,986</p>
+                                        <p class="model">RX 350h Luxury</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="BMW" data-model="BMW X3 xDrive30i M Sport" data-price="$71,786" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/bmw x3.webp" alt="BMW X3 xDrive30i M Sport" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">BMW</p>
+                                        <p class="price">$71,786</p>
+                                        <p class="model">BMW X3 xDrive30i M Sport</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Mercedes Benz" data-model="EQB SUV" data-price="$53,050" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/mercedes eqb suv.webp" alt="Mercedes Benz EQB SUV" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Mercedes Benz</p>
+                                        <p class="price">$53,050</p>
+                                        <p class="model">EQB SUV</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Mercedes Benz" data-model="EQS SUV" data-price="$104,400" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/mercedes eqs suv.webp" alt="Mercedes Benz EQS SUV" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Mercedes Benz</p>
+                                        <p class="price">$104,400</p>
+                                        <p class="model">EQS SUV</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Tesla" data-model="Model X" data-price="$63,990" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/tesla x.webp" alt="Tesla Model X" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Tesla</p>
+                                        <p class="price">$63,990</p>
+                                        <p class="model">Model X</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Tesla" data-model="Model S" data-price="$63,990" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/tesla s.webp" alt="Tesla Model S" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Tesla</p>
+                                        <p class="price">$63,990</p>
+                                        <p class="model">Model S</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Mercedes Benz" data-model="Mercedes-Maybach GLS SUV" data-price="$174,350" data-tag="New Arrival">
+                                    <span class="vehicle-card__badge">New</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/newVehicles/mercedes maybach.webp" alt="Mercedes-Maybach GLS SUV" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Mercedes Benz</p>
+                                        <p class="price">$174,350</p>
+                                        <p class="model">Mercedes-Maybach GLS SUV</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vehicle-category" data-reveal="fade-up">
+                    <div class="vehicle-category__header">
+                        <div>
+                            <span class="section-eyebrow">Certified Pre-Owned</span>
+                            <h2>Used Vehicles</h2>
+                        </div>
+                        <div class="slider-controls">
+                            <button type="button" class="slider-btn prev" data-slider="used" data-dir="-1" aria-label="Previous used vehicles">&#10094;</button>
+                            <span class="slider-counter" data-slider-counter="used">1 / 5</span>
+                            <button type="button" class="slider-btn next" data-slider="used" data-dir="1" aria-label="Next used vehicles">&#10095;</button>
+                        </div>
+                    </div>
+                    <div class="slider-container" data-slider-container="used">
+                        <div class="slider" data-slider="used">
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Mercedes Benz" data-model="EQS SUV Maybach" data-price="$179,900" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/mercedes maybach.webp" alt="Mercedes Benz EQS SUV Maybach" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Mercedes Benz</p>
+                                        <p class="price">$179,900</p>
+                                        <p class="model">EQS SUV Maybach</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Mercedes Benz" data-model="EQS Sedan" data-price="$104,400" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/mercedes eqs.webp" alt="Mercedes Benz EQS Sedan" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Mercedes Benz</p>
+                                        <p class="price">$104,400</p>
+                                        <p class="model">EQS Sedan</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="BMW" data-model="BMW 320i M Sport" data-price="$45,495" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/bmw 320i.webp" alt="BMW 320i M Sport" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">BMW</p>
+                                        <p class="price">$45,495</p>
+                                        <p class="model">BMW 320i M Sport</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="BMW" data-model="BMW 218i Gran Coupe Sport" data-price="$39,395" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/bmw 218i.webp" alt="BMW 218i Gran Coupe Sport" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">BMW</p>
+                                        <p class="price">$39,395</p>
+                                        <p class="model">BMW 218i Gran Coupe Sport</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Aston Martin" data-model="DB12 Coupe" data-price="$248,086" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/aston martin db12.webp" alt="Aston Martin DB12 Coupe" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Aston Martin</p>
+                                        <p class="price">$248,086</p>
+                                        <p class="model">DB12 Coupe</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Aston Martin" data-model="DBS 770 Ultimate" data-price="$422,086" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/aston martin dbs.webp" alt="Aston Martin DBS 770 Ultimate" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Aston Martin</p>
+                                        <p class="price">$422,086</p>
+                                        <p class="model">DBS 770 Ultimate</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Lexus" data-model="UX 250h Luxury" data-price="$53,820" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/lexus ux.webp" alt="Lexus UX 250h Luxury" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Lexus</p>
+                                        <p class="price">$53,820</p>
+                                        <p class="model">UX 250h Luxury</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="slider-item">
+                                <article class="vehicle-card" data-car-card data-brand="Lexus" data-model="RZ 450e Luxury" data-price="$59,850" data-tag="Certified">
+                                    <span class="vehicle-card__badge vehicle-card__badge--used">Certified</span>
+                                    <div class="vehicle-card__media">
+                                        <img src="../assets/usedVehicles/lexus rz.webp" alt="Lexus RZ 450e Luxury" loading="lazy" decoding="async">
+                                    </div>
+                                    <div class="card-content">
+                                        <p class="brand">Lexus</p>
+                                        <p class="price">$59,850</p>
+                                        <p class="model">RZ 450e Luxury</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="car-modal" id="carModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="carModalTitle">
+        <div class="car-modal__dialog">
+            <button type="button" class="car-modal__close" id="carModalClose" aria-label="Close vehicle preview">&times;</button>
+            <div class="car-modal__media">
+                <img id="carModalImg" src="../assets/logo.webp" alt="">
+            </div>
+            <div class="car-modal__body">
+                <span class="car-modal__tag" id="carModalTag">Featured</span>
+                <p class="car-modal__brand" id="carModalBrand"></p>
+                <h3 class="car-modal__title" id="carModalTitle"></h3>
+                <p class="car-modal__price" id="carModalPrice"></p>
+                <div class="car-modal__specs">
+                    <div class="car-modal__spec"><span>Category</span><strong id="carModalCategory">Featured</strong></div>
+                    <div class="car-modal__spec"><span>Inspection</span><strong>150-Point Certified</strong></div>
+                    <div class="car-modal__spec"><span>Availability</span><strong>In Showroom</strong></div>
+                </div>
+                <div class="car-modal__actions">
+                    <a href="showroom.html" class="car-modal__btn car-modal__btn--primary">View Showroom</a>
+                    <a href="register.html" class="car-modal__btn car-modal__btn--secondary">Book Test Drive</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container-footer">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../assets/logo.webp" alt="DiamondCut Motors Logo" class="footer-logo" loading="lazy" decoding="async">
+                    <p>Experience unparalleled luxury and performance with our meticulously crafted vehicles, designed to elevate every journey.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>company</h4>
+                    <ul>
+                        <li><a href="about.html">about us</a></li>
+                        <li><a href="cars.html">our services</a></li>
+                        <li><a href="showroom.html">showroom</a></li>
+                        <li><a href="register.html">membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>get help</h4>
+                    <ul>
+                        <li><a href="about.html">FAQ</a></li>
+                        <li><a href="cars.html">shipping</a></li>
+                        <li><a href="cars.html">returns</a></li>
+                        <li><a href="register.html">order status</a></li>
+                        <li><a href="register.html">payment options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>follow us</h4>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="../assets/social/tiktok.webp" alt="TikTok" loading="lazy" decoding="async"></a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="../assets/social/x.webp" alt="X" loading="lazy" decoding="async"></a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../assets/social/instagram.webp" alt="Instagram" loading="lazy" decoding="async"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2024 DiamondCut Motors.
+        </div>
+    </footer>
+
+    <script src="../js/shared/theme.js" defer></script>
+    <script src="../js/shared/animations.js" defer></script>
+    <script src="../js/shared/navbar.js" defer></script>
+    <script src="../js/shared/brands.js" defer></script>
+    <script src="../js/pages/cars.js" defer></script>
+</body>
+</html>

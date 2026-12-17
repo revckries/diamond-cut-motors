@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiamondCut Motors — Client Portal</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="preload" as="image" href="../assets/startPage/cars.webp" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>if(localStorage.getItem('dcm-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}</script>
+    <link rel="stylesheet" href="../css/shared/base.css">
+    <link rel="stylesheet" href="../css/shared/navbar.css">
+    <link rel="stylesheet" href="../css/pages/register.css">
+</head>
+<body class="auth-page">
+    <main class="auth-shell">
+        <aside class="auth-showcase">
+            <img src="../assets/startPage/cars.webp" alt="DiamondCut Motors performance coupe" class="auth-showcase__bg" fetchpriority="high" decoding="async">
+            <div class="auth-showcase__content">
+                <div class="auth-showcase__top">
+                    <a href="home.html" class="auth-brand" aria-label="DiamondCut Motors Home">
+                        <img src="../assets/logo.webp" alt="DiamondCut Motors logo" decoding="async">
+                        <span class="auth-brand__text">
+                            <strong>DiamondCut</strong>
+                            <small>Motors</small>
+                        </span>
+                    </a>
+                    <span class="auth-badge">Private Client Portal</span>
+                </div>
+
+                <div class="auth-showcase__bottom">
+                    <h1>Your Private Garage Awaits.</h1>
+                    <p>Reserve flagship vehicles, schedule private showroom viewings, and manage bespoke concierge services across Indonesia.</p>
+                    <div class="auth-stats">
+                        <div class="auth-stat">
+                            <strong>105+</strong>
+                            <span>Showrooms</span>
+                        </div>
+                        <div class="auth-stat">
+                            <strong>150-Pt</strong>
+                            <span>Certified</span>
+                        </div>
+                        <div class="auth-stat">
+                            <strong>24/7</strong>
+                            <span>Concierge</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <section class="auth-panel" aria-label="Authentication">
+            <div class="auth-panel__top">
+                <a href="home.html" class="back-home">&larr; Back to Home</a>
+                <div class="theme-switch theme-switch--surface" role="group" aria-label="Color theme">
+                    <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                        <span>Light</span>
+                    </button>
+                    <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        <span>Dark</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="auth-tabs" role="tablist" aria-label="Switch authentication mode" data-active="login">
+                <span class="auth-tabs__slider" aria-hidden="true"></span>
+                <button type="button" class="auth-tab-btn is-active" data-auth-mode="login" role="tab" aria-selected="true" aria-controls="login-panel">Sign In</button>
+                <button type="button" class="auth-tab-btn" data-auth-mode="register" role="tab" aria-selected="false" aria-controls="register-panel">Create Account</button>
+            </div>
+
+            <div class="auth-form-panel is-active" id="login-panel" role="tabpanel">
+                <div class="auth-form-header">
+                    <h2>Welcome Back</h2>
+                    <p>Sign in to access your saved vehicles and showroom appointments.</p>
+                </div>
+
+                <form class="auth-form" id="login-form" novalidate>
+                    <div class="form-control">
+                        <label class="field-label" for="login-email">Email Address</label>
+                        <input type="email" id="login-email" placeholder="you@example.com" autocomplete="email" required>
+                        <small class="error-msg" id="login-email-error"></small>
+                    </div>
+
+                    <div class="form-control form-control--password">
+                        <label class="field-label" for="login-password">Password</label>
+                        <div class="input-wrap">
+                            <input type="password" id="login-password" placeholder="Enter your password" autocomplete="current-password" required>
+                            <button type="button" class="password-toggle" data-target="login-password" aria-label="Show password" aria-pressed="false">Show</button>
+                        </div>
+                        <small class="error-msg" id="login-password-error"></small>
+                    </div>
+
+                    <div class="content-row">
+                        <label class="remember-wrap" for="remember-me">
+                            <input type="checkbox" id="remember-me">
+                            <span>Remember me</span>
+                        </label>
+                        <button type="button" class="forgot-btn" id="forgot-password-btn">Forgot password?</button>
+                    </div>
+
+                    <button type="submit" class="auth-btn">Sign In</button>
+                    <div class="form-feedback" id="login-feedback" role="status" aria-live="polite"></div>
+
+                    <div class="auth-divider"><span>or continue with</span></div>
+
+                    <div class="social-container">
+                        <a href="home.html" class="social-pill" aria-label="Continue with Apple">
+                            <img src="../assets/social/apple.webp" alt="Apple" loading="lazy" decoding="async">
+                            <span>Apple</span>
+                        </a>
+                        <a href="home.html" class="social-pill" aria-label="Continue with Google">
+                            <img src="../assets/social/google.webp" alt="Google" loading="lazy" decoding="async">
+                            <span>Google</span>
+                        </a>
+                        <a href="home.html" class="social-pill" aria-label="Continue with Facebook">
+                            <img src="../assets/social/facebook.webp" alt="Facebook" loading="lazy" decoding="async">
+                            <span>Facebook</span>
+                        </a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="auth-form-panel" id="register-panel" role="tabpanel" hidden>
+                <div class="auth-form-header">
+                    <h2>Create Account</h2>
+                    <p>Join DiamondCut Motors for priority allocations and private test drives.</p>
+                </div>
+
+                <form class="auth-form" id="register-form" novalidate>
+                    <div class="form-control">
+                        <label class="field-label" for="username">Full Name</label>
+                        <input type="text" id="username" placeholder="Your full name" autocomplete="name" required>
+                        <small class="error-msg" id="username-error"></small>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-control">
+                            <label class="field-label" for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+                            <small class="error-msg" id="email-error"></small>
+                        </div>
+
+                        <div class="form-control">
+                            <label class="field-label" for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="081234567890" autocomplete="tel" required>
+                            <small class="error-msg" id="phone-error"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-control form-control--password">
+                            <label class="field-label" for="password">Password</label>
+                            <div class="input-wrap">
+                                <input type="password" id="password" placeholder="Min. 8 characters" autocomplete="new-password" required>
+                                <button type="button" class="password-toggle" data-target="password" aria-label="Show password" aria-pressed="false">Show</button>
+                            </div>
+                            <small class="error-msg" id="password-error"></small>
+                        </div>
+
+                        <div class="form-control form-control--password">
+                            <label class="field-label" for="confirm-password">Confirm Password</label>
+                            <div class="input-wrap">
+                                <input type="password" id="confirm-password" placeholder="Repeat password" autocomplete="new-password" required>
+                                <button type="button" class="password-toggle" data-target="confirm-password" aria-label="Show confirm password" aria-pressed="false">Show</button>
+                            </div>
+                            <small class="error-msg" id="confirm-password-error"></small>
+                        </div>
+                    </div>
+
+                    <div class="form-control terms">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the DiamondCut Motors terms and services</label>
+                        <small class="error-msg" id="terms-error"></small>
+                    </div>
+
+                    <button type="submit" class="auth-btn">Create Account</button>
+                    <div class="form-feedback" id="register-feedback" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="../js/shared/theme.js" defer></script>
+    <script src="../js/pages/register.js" defer></script>
+</body>
+</html>

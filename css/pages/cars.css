@@ -1,0 +1,197 @@
+.vehicles-section {
+    padding: 48px 0 24px;
+    background-color: var(--color-surface-alt);
+}
+
+.vehicle-category {
+    margin-bottom: 56px;
+}
+
+.vehicle-category:last-child {
+    margin-bottom: 16px;
+}
+
+.vehicle-category__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.vehicle-category__header h2 {
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+    font-weight: 600;
+}
+
+.slider-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.slider-counter {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--color-muted);
+    min-width: 46px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.slider-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-card);
+    color: var(--color-ink);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.slider-btn:hover {
+    background-color: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-ink-contrast);
+    transform: scale(1.05);
+}
+
+.slider-btn:active {
+    transform: scale(0.95);
+}
+
+.slider-btn:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+}
+
+.slider-container {
+    overflow: hidden;
+    width: 100%;
+    padding: 8px 0 18px;
+    touch-action: pan-y;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+}
+
+.slider-item {
+    flex: 0 0 25%;
+    padding: 0 9px;
+}
+
+.vehicle-card {
+    position: relative;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    cursor: pointer;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-ink);
+}
+
+.vehicle-card__badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: var(--color-ink);
+    color: var(--color-ink-contrast);
+}
+
+.vehicle-card__badge--used {
+    background-color: var(--color-card);
+    color: var(--color-ink);
+    border: 1px solid var(--color-border);
+}
+
+.vehicle-card__media {
+    background-color: var(--color-media-bg);
+    border-bottom: 1px solid var(--color-border);
+    aspect-ratio: 16 / 10;
+    padding: 24px 14px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.vehicle-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.vehicle-card:hover .vehicle-card__media img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+    justify-content: center;
+}
+
+.card-content .brand {
+    font-size: 0.76rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-muted);
+}
+
+.card-content .price {
+    font-size: 1.32rem;
+    font-weight: 600;
+    color: var(--color-ink);
+}
+
+.card-content .model {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+}
+
+@media screen and (max-width: 1023px) {
+    .slider-item {
+        flex: 0 0 50%;
+    }
+}
+
+@media screen and (max-width: 639px) {
+    .slider-item {
+        flex: 0 0 100%;
+        padding: 0 4px;
+    }
+}

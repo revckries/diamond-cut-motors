@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiamondCut Motors — Showroom</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="preload" as="image" href="../assets/startPage/showroom.webp" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>if(localStorage.getItem('dcm-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}</script>
+    <link rel="stylesheet" href="../css/shared/base.css">
+    <link rel="stylesheet" href="../css/shared/animations.css">
+    <link rel="stylesheet" href="../css/shared/navbar.css">
+    <link rel="stylesheet" href="../css/shared/brands.css">
+    <link rel="stylesheet" href="../css/shared/gallery.css">
+    <link rel="stylesheet" href="../css/shared/footer.css">
+    <link rel="stylesheet" href="../css/pages/showroom.css">
+</head>
+<body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="home.html" class="brand-lockup" aria-label="DiamondCut Motors Home">
+                <img src="../assets/logo.webp" alt="DiamondCut Motors logo" class="brand-lockup__logo" decoding="async">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">DiamondCut</span>
+                    <span class="brand-lockup__sub">Motors</span>
+                </span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="cars.html">Cars Collection</a>
+                <a href="showroom.html">Showroom</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="theme-switch" role="group" aria-label="Color theme">
+                    <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                        <span>Light</span>
+                    </button>
+                    <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        <span>Dark</span>
+                    </button>
+                </div>
+                <a href="register.html" class="btn-signin">Sign In</a>
+                <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navDrawer">
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+    <nav class="nav-drawer" id="navDrawer" aria-label="Mobile navigation" aria-hidden="true">
+        <span class="nav-drawer__label">Navigation</span>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cars.html">Cars Collection</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+        </ul>
+        <div class="nav-drawer__theme">
+            <span class="nav-drawer__theme-label">Appearance</span>
+            <div class="theme-switch theme-switch--surface" role="group" aria-label="Color theme">
+                <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <span>Light</span>
+                </button>
+                <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <span>Dark</span>
+                </button>
+            </div>
+        </div>
+        <div class="nav-drawer__footer">
+            <a href="register.html" class="nav-drawer__signin">Sign In / Client Portal</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <img src="../assets/startPage/showroom.webp" alt="Black Porsche Panamera Turbo driving at speed" class="background-image" data-parallax="0.28" fetchpriority="high" decoding="async">
+            <div class="hero-text" data-hero-fade>
+                <span class="hero-eyebrow hero-animate">105 Branches Nationwide</span>
+                <h1 class="hero-animate hero-animate--delay-1">Showroom</h1>
+                <p class="hero-animate hero-animate--delay-2">Step In and Drive Out in Style</p>
+            </div>
+            <a href="#brands" class="scroll-cue" aria-label="Scroll to content">
+                <span>Scroll</span>
+                <span class="scroll-cue__line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <section class="carsCollec" id="brands">
+            <div class="section-container">
+                <div class="carsCollec-header" data-reveal="fade-up">
+                    <span class="section-eyebrow">Global Partners</span>
+                    <h2>Our Premium Brand</h2>
+                </div>
+                <div class="brands" data-reveal-stagger="45">
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/bentley.webp" alt="Bentley" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/audi.webp" alt="Audi" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/mercedes.webp" alt="Mercedes-Benz" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/bmw.webp" alt="BMW" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/ford.webp" alt="Ford" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/tesla.webp" alt="Tesla" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/porsche.webp" alt="Porsche" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="more-brands-collapse" id="moreBrands" aria-hidden="true">
+                    <div class="more-brands-collapse__inner">
+                        <div class="more-brands">
+                            <div class="brand-box"><img src="../assets/car logo/ferrari.webp" alt="Ferrari" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/licoln.webp" alt="Lincoln" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/jaguar.webp" alt="Jaguar" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/lamborghini.webp" alt="Lamborghini" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/aston martin.webp" alt="Aston Martin" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/rolls royce.webp" alt="Rolls-Royce" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/volkswagen.webp" alt="Volkswagen" loading="lazy" decoding="async"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="brands-toggle-wrap">
+                    <button type="button" class="toggle-brands-btn" aria-expanded="false" aria-controls="moreBrands">
+                        <span class="toggle-brands-btn__label">Show More Brands</span>
+                        <span class="toggle-brands-btn__icon" aria-hidden="true">▼</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="carousel-section">
+            <div class="section-container">
+                <div class="carousel-section__header" data-reveal="fade-up">
+                    <span class="section-eyebrow">Showroom Highlights</span>
+                    <h2>Gallery</h2>
+                </div>
+                <div class="carousel" data-reveal="scale-in" aria-label="Showroom photo carousel">
+                    <div class="carousel__item carousel__item--left">
+                        <img src="../assets/carousel/carousel1.webp" alt="Showroom vehicle highlight 1" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel__item carousel__item--main">
+                        <img src="../assets/carousel/carousel2.webp" alt="Showroom vehicle highlight 2" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel__item carousel__item--right">
+                        <img src="../assets/carousel/carousel3.webp" alt="Showroom vehicle highlight 3" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel__item">
+                        <img src="../assets/carousel/carousel4.webp" alt="Showroom vehicle highlight 4" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel__item">
+                        <img src="../assets/carousel/carousel5.webp" alt="Showroom vehicle highlight 5" loading="lazy" decoding="async">
+                    </div>
+                    <div class="carousel__item">
+                        <img src="../assets/carousel/carousel6.webp" alt="Showroom vehicle highlight 6" loading="lazy" decoding="async">
+                    </div>
+                </div>
+                <div class="carousel__btns">
+                    <button type="button" class="carousel__btn" id="leftBtn" aria-label="Previous showroom photo">&#10094;</button>
+                    <div class="carousel__dots" role="tablist" aria-label="Carousel slide indicators">
+                        <button type="button" class="carousel__dot" aria-label="Slide 1"></button>
+                        <button type="button" class="carousel__dot is-active" aria-label="Slide 2"></button>
+                        <button type="button" class="carousel__dot" aria-label="Slide 3"></button>
+                        <button type="button" class="carousel__dot" aria-label="Slide 4"></button>
+                        <button type="button" class="carousel__dot" aria-label="Slide 5"></button>
+                        <button type="button" class="carousel__dot" aria-label="Slide 6"></button>
+                    </div>
+                    <button type="button" class="carousel__btn" id="rightBtn" aria-label="Next showroom photo">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section showroom-gallery">
+            <div class="section-container">
+                <div class="gallery-header" data-reveal="fade-up">
+                    <span class="section-eyebrow">Curated Angles</span>
+                    <h2>Wall of Icons</h2>
+                </div>
+                <div class="gallery" data-reveal="scale-in" aria-label="Showroom wall of cars">
+                    <div class="box box-1"><span class="box__caption">Grand Tourer</span></div>
+                    <div class="box box-2"><span class="box__caption">Track Precision</span></div>
+                    <div class="box box-3"><span class="box__caption">Bespoke Cabin</span></div>
+                    <div class="box box-4"><span class="box__caption">Iconic Silhouette</span></div>
+                    <div class="box box-5"><span class="box__caption">Modern Classic</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container-footer">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../assets/logo.webp" alt="DiamondCut Motors Logo" class="footer-logo" loading="lazy" decoding="async">
+                    <p>Experience unparalleled luxury and performance with our meticulously crafted vehicles, designed to elevate every journey.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>company</h4>
+                    <ul>
+                        <li><a href="about.html">about us</a></li>
+                        <li><a href="cars.html">our services</a></li>
+                        <li><a href="showroom.html">showroom</a></li>
+                        <li><a href="register.html">membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>get help</h4>
+                    <ul>
+                        <li><a href="about.html">FAQ</a></li>
+                        <li><a href="cars.html">shipping</a></li>
+                        <li><a href="cars.html">returns</a></li>
+                        <li><a href="register.html">order status</a></li>
+                        <li><a href="register.html">payment options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>follow us</h4>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="../assets/social/tiktok.webp" alt="TikTok" loading="lazy" decoding="async"></a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="../assets/social/x.webp" alt="X" loading="lazy" decoding="async"></a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../assets/social/instagram.webp" alt="Instagram" loading="lazy" decoding="async"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2024 DiamondCut Motors.
+        </div>
+    </footer>
+
+    <script src="../js/shared/theme.js" defer></script>
+    <script src="../js/shared/animations.js" defer></script>
+    <script src="../js/shared/navbar.js" defer></script>
+    <script src="../js/shared/brands.js" defer></script>
+    <script src="../js/pages/showroom.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+.carsCollec {
+    padding: 64px 0 48px;
+    background-color: var(--color-bg);
+}
+
+.carsCollec-header {
+    margin-bottom: 24px;
+}
+
+.carsCollec h2,
+.carsCollec h3 {
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+    font-weight: 600;
+}
+
+.brands,
+.more-brands {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 14px;
+}
+
+.more-brands-collapse {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    margin-top: 0;
+    transition:
+        grid-template-rows 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 0.35s ease,
+        margin-top 0.35s ease;
+}
+
+.more-brands-collapse.is-open {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    margin-top: 14px;
+}
+
+.more-brands-collapse__inner {
+    overflow: hidden;
+    padding: 4px 0;
+}
+
+.brand-box {
+    aspect-ratio: 1 / 1;
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    background-color: var(--color-brand-tile);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    transition:
+        transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+        border-color 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.brand-box:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-ink);
+}
+
+.brand-box img {
+    max-width: 82%;
+    max-height: 82%;
+    object-fit: contain;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brand-box:hover img {
+    transform: scale(1.06);
+}
+
+.brands-toggle-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.toggle-brands-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 24px;
+    min-height: 44px;
+    border-radius: 999px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toggle-brands-btn:hover {
+    background-color: var(--color-ink);
+    color: var(--color-ink-contrast);
+    border-color: var(--color-ink);
+    transform: translateY(-1px);
+}
+
+.toggle-brands-btn:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+}
+
+.toggle-brands-btn__icon {
+    display: inline-block;
+    font-size: 0.72rem;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toggle-brands-btn[aria-expanded="true"] .toggle-brands-btn__icon {
+    transform: rotate(180deg);
+}
+
+@media screen and (max-width: 1024px) {
+    .brands,
+    .more-brands {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .carsCollec {
+        padding: 48px 0 32px;
+    }
+
+    .brands,
+    .more-brands {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .brands,
+    .more-brands {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

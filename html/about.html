@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiamondCut Motors — About Us</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="preload" as="image" href="../assets/startPage/about.webp" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>if(localStorage.getItem('dcm-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}</script>
+    <link rel="stylesheet" href="../css/shared/base.css">
+    <link rel="stylesheet" href="../css/shared/animations.css">
+    <link rel="stylesheet" href="../css/shared/navbar.css">
+    <link rel="stylesheet" href="../css/shared/about-section.css">
+    <link rel="stylesheet" href="../css/shared/footer.css">
+    <link rel="stylesheet" href="../css/pages/about.css">
+</head>
+<body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="home.html" class="brand-lockup" aria-label="DiamondCut Motors Home">
+                <img src="../assets/logo.webp" alt="DiamondCut Motors logo" class="brand-lockup__logo" decoding="async">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">DiamondCut</span>
+                    <span class="brand-lockup__sub">Motors</span>
+                </span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="cars.html">Cars Collection</a>
+                <a href="showroom.html">Showroom</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="theme-switch" role="group" aria-label="Color theme">
+                    <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                        <span>Light</span>
+                    </button>
+                    <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        <span>Dark</span>
+                    </button>
+                </div>
+                <a href="register.html" class="btn-signin">Sign In</a>
+                <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navDrawer">
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+    <nav class="nav-drawer" id="navDrawer" aria-label="Mobile navigation" aria-hidden="true">
+        <span class="nav-drawer__label">Navigation</span>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cars.html">Cars Collection</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+        </ul>
+        <div class="nav-drawer__theme">
+            <span class="nav-drawer__theme-label">Appearance</span>
+            <div class="theme-switch theme-switch--surface" role="group" aria-label="Color theme">
+                <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <span>Light</span>
+                </button>
+                <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <span>Dark</span>
+                </button>
+            </div>
+        </div>
+        <div class="nav-drawer__footer">
+            <a href="register.html" class="nav-drawer__signin">Sign In / Client Portal</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <img src="../assets/startPage/about.webp" alt="White sports coupe on a scenic coastal road" class="background-image" data-parallax="0.28" fetchpriority="high" decoding="async">
+            <div class="hero-text" data-hero-fade>
+                <span class="hero-eyebrow hero-animate">Our Story &amp; Heritage</span>
+                <h1 class="hero-animate hero-animate--delay-1">About Us</h1>
+                <p class="hero-animate hero-animate--delay-2">Get to Know Us Better</p>
+            </div>
+            <a href="#about-stats" class="scroll-cue" aria-label="Scroll to content">
+                <span>Scroll</span>
+                <span class="scroll-cue__line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <section class="aboutUs" id="about-stats">
+            <div class="dataStat">
+                <div class="dataStat-inner" data-reveal-stagger="60">
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="890">0</span>M</h3>
+                        <p>CARS FOR SALE</p>
+                    </div>
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="500">0</span>M</h3>
+                        <p>BRAND PARTNER</p>
+                    </div>
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="987">0</span>M</h3>
+                        <p>CARS SOLD</p>
+                    </div>
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="698">0</span>M</h3>
+                        <p>VISITORS PER DAY</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-container">
+                <div class="about-card" data-reveal="fade-up">
+                    <div class="about-card__visual" data-parallax-card>
+                        <img src="../assets/carAbout/about1.webp" alt="Close-up of luxury car headlight" loading="lazy" decoding="async">
+                    </div>
+                    <div class="about-card__content">
+                        <span class="section-eyebrow">Heritage &amp; Trust</span>
+                        <h2>About Us</h2>
+                        <p>Welcome to Diamond Cut, where automotive excellence meets unparalleled luxury. We are a premier destination for discerning enthusiasts who demand the finest in high performance vehicles and bespoke craftsmanship.</p>
+                        <ul>
+                            <li>We are located in Indonesia since 1998 and have selected 105 branches throughout Indonesia.</li>
+                            <li>We have a license and official letter from the government to sell quality imported cars.</li>
+                            <li>We fix 4 out of 5 cars at the roadside.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="vmh-grid" data-reveal-stagger="75">
+                    <div class="vmh-card vision" data-reveal="fade-up">
+                        <h3>Vision</h3>
+                        <p>Leading in the luxury automotive market by consistently exceeding with offering an extraordinary selection of premium vehicles and deliver a personalized, customer-centric experience that sets new standards in the industry.</p>
+                    </div>
+                    <div class="vmh-card mission" data-reveal="fade-up">
+                        <h3>Mission</h3>
+                        <p>Curate a collection of the world’s most prestigious automobiles and provide a seamless, enjoyable purchasing process tailored to each individual’s needs.</p>
+                    </div>
+                    <div class="vmh-card history" data-reveal="fade-up">
+                        <h3>History</h3>
+                        <p>Established in 1998, DiamondCut Motors was founded on a passion for luxury and a commitment to excellence. Our journey started with a simple idea to provide car enthusiasts with access to the finest vehicles in the world.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="connect-section">
+            <div class="section-container">
+                <div class="connectUs">
+                    <div class="connect-image" data-reveal="fade-left">
+                        <img src="../assets/carAbout/about2.webp" alt="Luxury car showcased inside DiamondCut showroom" loading="lazy" decoding="async">
+                    </div>
+                    <div class="connect-content" data-reveal="fade-right">
+                        <span class="section-eyebrow">Concierge Support</span>
+                        <h2>Connect With Us</h2>
+                        <p>Reach out to our team for any inquiries about our collection, services, or your car-buying journey. Connect with us through our contact form, email, or social media channels, and let's drive your experience forward together.</p>
+                        <ul class="social">
+                            <li class="icon tiktok">
+                                <span class="tooltip">TikTok</span>
+                                <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok">
+                                    <img src="../assets/social/tiktok.webp" alt="TikTok" loading="lazy" decoding="async">
+                                </a>
+                            </li>
+                            <li class="icon twitter">
+                                <span class="tooltip">X</span>
+                                <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on X">
+                                    <img src="../assets/social/x.webp" alt="X" loading="lazy" decoding="async">
+                                </a>
+                            </li>
+                            <li class="icon instagram">
+                                <span class="tooltip">Instagram</span>
+                                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram">
+                                    <img src="../assets/social/instagram.webp" alt="Instagram" loading="lazy" decoding="async">
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container-footer">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../assets/logo.webp" alt="DiamondCut Motors Logo" class="footer-logo" loading="lazy" decoding="async">
+                    <p>Experience unparalleled luxury and performance with our meticulously crafted vehicles, designed to elevate every journey.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>company</h4>
+                    <ul>
+                        <li><a href="about.html">about us</a></li>
+                        <li><a href="cars.html">our services</a></li>
+                        <li><a href="showroom.html">showroom</a></li>
+                        <li><a href="register.html">membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>get help</h4>
+                    <ul>
+                        <li><a href="about.html">FAQ</a></li>
+                        <li><a href="cars.html">shipping</a></li>
+                        <li><a href="cars.html">returns</a></li>
+                        <li><a href="register.html">order status</a></li>
+                        <li><a href="register.html">payment options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>follow us</h4>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="../assets/social/tiktok.webp" alt="TikTok" loading="lazy" decoding="async"></a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="../assets/social/x.webp" alt="X" loading="lazy" decoding="async"></a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../assets/social/instagram.webp" alt="Instagram" loading="lazy" decoding="async"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2024 DiamondCut Motors.
+        </div>
+    </footer>
+
+    <script src="../js/shared/theme.js" defer></script>
+    <script src="../js/shared/animations.js" defer></script>
+    <script src="../js/shared/navbar.js" defer></script>
+    <script src="../js/shared/counter.js" defer></script>
+    <script src="../js/pages/about.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+.recommended-cars-section {
+    padding: 56px 0 64px;
+    background-color: var(--color-surface-alt);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.section-header h2 {
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+    font-weight: 600;
+}
+
+.show-all {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-ink);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--color-border);
+    background-color: var(--color-card);
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.show-all::after {
+    content: "↗";
+    font-size: 0.95rem;
+    transition: transform 0.2s ease;
+}
+
+.show-all:hover {
+    background-color: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-ink-contrast);
+    transform: translateY(-1px);
+}
+
+.show-all:hover::after {
+    transform: translate(2px, -2px);
+}
+
+.cars-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.car-card {
+    position: relative;
+    background-color: var(--color-card);
+    border-radius: 20px;
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-ink);
+}
+
+.car-card__badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: var(--color-card);
+    color: var(--color-ink);
+    border: 1px solid var(--color-border);
+}
+
+.car-card__media {
+    background-color: var(--color-media-bg);
+    border-bottom: 1px solid var(--color-border);
+    padding: 28px 16px 16px;
+    aspect-ratio: 16 / 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.car-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.car-card:hover .car-card__media img {
+    transform: scale(1.05);
+}
+
+.car-info {
+    padding: 18px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.car-info span {
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 500;
+    color: var(--color-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.car-info h3 {
+    font-size: 1.38rem;
+    color: var(--color-ink);
+    font-weight: 600;
+    margin: 4px 0 2px;
+}
+
+.car-info p {
+    font-size: 0.92rem;
+    color: var(--color-muted);
+    margin-bottom: 14px;
+}
+
+.car-card__cta {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--color-ink);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.car-card__cta span:last-child {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.car-card:hover .car-card__cta span:last-child {
+    background-color: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-ink-contrast);
+}
+
+.see-all-wrap {
+    max-width: 1040px;
+    margin: 34px auto 0;
+}
+
+.see-all-link {
+    display: block;
+    width: 100%;
+    padding: 15px 24px;
+    text-align: center;
+    background-color: var(--color-ink);
+    color: var(--color-ink-contrast);
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    border-radius: 14px;
+    transition: background-color 0.22s ease, transform 0.22s ease, opacity 0.2s ease;
+}
+
+.see-all-link:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+@media screen and (max-width: 1024px) {
+    .cars-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 560px) {
+    .cars-container {
+        grid-template-columns: 1fr;
+    }
+}

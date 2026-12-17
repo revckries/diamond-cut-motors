@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiamondCut Motors — Home</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="preload" as="image" href="../assets/startPage/home.webp" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>if(localStorage.getItem('dcm-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}</script>
+    <link rel="stylesheet" href="../css/shared/base.css">
+    <link rel="stylesheet" href="../css/shared/animations.css">
+    <link rel="stylesheet" href="../css/shared/navbar.css">
+    <link rel="stylesheet" href="../css/shared/brands.css">
+    <link rel="stylesheet" href="../css/shared/about-section.css">
+    <link rel="stylesheet" href="../css/shared/gallery.css">
+    <link rel="stylesheet" href="../css/shared/footer.css">
+    <link rel="stylesheet" href="../css/pages/home.css">
+</head>
+<body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="home.html" class="brand-lockup" aria-label="DiamondCut Motors Home">
+                <img src="../assets/logo.webp" alt="DiamondCut Motors logo" class="brand-lockup__logo" decoding="async">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">DiamondCut</span>
+                    <span class="brand-lockup__sub">Motors</span>
+                </span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Primary navigation">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="cars.html">Cars Collection</a>
+                <a href="showroom.html">Showroom</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="theme-switch" role="group" aria-label="Color theme">
+                    <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                        <span>Light</span>
+                    </button>
+                    <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                        <span>Dark</span>
+                    </button>
+                </div>
+                <a href="register.html" class="btn-signin">Sign In</a>
+                <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navDrawer">
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                    <span class="menu-btn__bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+    <nav class="nav-drawer" id="navDrawer" aria-label="Mobile navigation" aria-hidden="true">
+        <span class="nav-drawer__label">Navigation</span>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cars.html">Cars Collection</a></li>
+            <li><a href="showroom.html">Showroom</a></li>
+        </ul>
+        <div class="nav-drawer__theme">
+            <span class="nav-drawer__theme-label">Appearance</span>
+            <div class="theme-switch theme-switch--surface" role="group" aria-label="Color theme">
+                <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    <span>Light</span>
+                </button>
+                <button type="button" class="theme-switch__btn" data-theme-value="dark" aria-label="Dark mode" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <span>Dark</span>
+                </button>
+            </div>
+        </div>
+        <div class="nav-drawer__footer">
+            <a href="register.html" class="nav-drawer__signin">Sign In / Client Portal</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <img src="../assets/startPage/home.webp" alt="Luxury performance sedans on a mountain road" class="background-image" data-parallax="0.28" fetchpriority="high" decoding="async">
+            <div class="hero-text" data-hero-fade>
+                <span class="hero-eyebrow hero-animate">Luxury Automotive Dealership · Est. 1998</span>
+                <h1 class="hero-animate hero-animate--delay-1">Elegance Redefined, Drive the Extraordinary</h1>
+                <p class="hero-animate hero-animate--delay-2">Discover luxury and performance like never before.</p>
+                <div class="hero-actions hero-animate hero-animate--delay-3">
+                    <a href="cars.html" class="hero-btn hero-btn--primary">Explore Collection</a>
+                    <a href="showroom.html" class="hero-btn hero-btn--glass">Visit Showroom</a>
+                </div>
+            </div>
+            <a href="#brands" class="scroll-cue" aria-label="Scroll to content">
+                <span>Scroll</span>
+                <span class="scroll-cue__line" aria-hidden="true"></span>
+            </a>
+        </section>
+
+        <section class="carsCollec" id="brands">
+            <div class="section-container">
+                <div class="carsCollec-header" data-reveal="fade-up">
+                    <span class="section-eyebrow">Global Partners</span>
+                    <h2>Our Premium Brand</h2>
+                </div>
+                <div class="brands" data-reveal-stagger="45">
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/bentley.webp" alt="Bentley" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/audi.webp" alt="Audi" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/mercedes.webp" alt="Mercedes-Benz" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/bmw.webp" alt="BMW" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/ford.webp" alt="Ford" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/tesla.webp" alt="Tesla" loading="lazy" decoding="async"></div>
+                    <div class="brand-box" data-reveal="scale-in"><img src="../assets/car logo/porsche.webp" alt="Porsche" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="more-brands-collapse" id="moreBrands" aria-hidden="true">
+                    <div class="more-brands-collapse__inner">
+                        <div class="more-brands">
+                            <div class="brand-box"><img src="../assets/car logo/ferrari.webp" alt="Ferrari" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/licoln.webp" alt="Lincoln" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/jaguar.webp" alt="Jaguar" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/lamborghini.webp" alt="Lamborghini" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/aston martin.webp" alt="Aston Martin" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/rolls royce.webp" alt="Rolls-Royce" loading="lazy" decoding="async"></div>
+                            <div class="brand-box"><img src="../assets/car logo/volkswagen.webp" alt="Volkswagen" loading="lazy" decoding="async"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="brands-toggle-wrap">
+                    <button type="button" class="toggle-brands-btn" aria-expanded="false" aria-controls="moreBrands">
+                        <span class="toggle-brands-btn__label">Show More Brands</span>
+                        <span class="toggle-brands-btn__icon" aria-hidden="true">▼</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="recommended-cars-section">
+            <div class="section-container">
+                <div class="section-header" data-reveal="fade-up">
+                    <div>
+                        <span class="section-eyebrow">Curated Highlights</span>
+                        <h2>Our Recommended Cars</h2>
+                    </div>
+                    <a href="cars.html" class="show-all">Show All</a>
+                </div>
+                <div class="cars-container" data-reveal-stagger="65">
+                    <article class="car-card" data-reveal="fade-up" data-car-card data-brand="Mercedes Benz" data-model="CLE Coupe" data-price="$56,500" data-tag="Featured">
+                        <span class="car-card__badge">Featured</span>
+                        <div class="car-card__media">
+                            <img src="../assets/recommended/mercedes cle coupe.webp" alt="Mercedes Benz CLE Coupe" loading="lazy" decoding="async">
+                        </div>
+                        <div class="car-info">
+                            <span>Mercedes Benz</span>
+                            <h3>$56,500</h3>
+                            <p>CLE Coupe</p>
+                            <div class="car-card__cta"><span>Quick View</span><span aria-hidden="true">&rarr;</span></div>
+                        </div>
+                    </article>
+                    <article class="car-card" data-reveal="fade-up" data-car-card data-brand="BMW" data-model="BMW i5" data-price="$84,100" data-tag="Electric">
+                        <span class="car-card__badge">Electric</span>
+                        <div class="car-card__media">
+                            <img src="../assets/recommended/bmw i5.webp" alt="BMW i5" loading="lazy" decoding="async">
+                        </div>
+                        <div class="car-info">
+                            <span>BMW</span>
+                            <h3>$84,100</h3>
+                            <p>BMW i5</p>
+                            <div class="car-card__cta"><span>Quick View</span><span aria-hidden="true">&rarr;</span></div>
+                        </div>
+                    </article>
+                    <article class="car-card" data-reveal="fade-up" data-car-card data-brand="Audi" data-model="Audi e-Tron GT" data-price="$107,995" data-tag="Electric">
+                        <span class="car-card__badge">Electric</span>
+                        <div class="car-card__media">
+                            <img src="../assets/recommended/audi e-tron gt.webp" alt="Audi e-Tron GT" loading="lazy" decoding="async">
+                        </div>
+                        <div class="car-info">
+                            <span>Audi</span>
+                            <h3>$107,995</h3>
+                            <p>Audi e-Tron GT</p>
+                            <div class="car-card__cta"><span>Quick View</span><span aria-hidden="true">&rarr;</span></div>
+                        </div>
+                    </article>
+                    <article class="car-card" data-reveal="fade-up" data-car-card data-brand="Porsche" data-model="Porsche 911 Turbo S" data-price="$184,350" data-tag="Flagship">
+                        <span class="car-card__badge">Flagship</span>
+                        <div class="car-card__media">
+                            <img src="../assets/recommended/porsche 911 turbo s.webp" alt="Porsche 911 Turbo S" loading="lazy" decoding="async">
+                        </div>
+                        <div class="car-info">
+                            <span>Porsche</span>
+                            <h3>$184,350</h3>
+                            <p>Porsche 911 Turbo S</p>
+                            <div class="car-card__cta"><span>Quick View</span><span aria-hidden="true">&rarr;</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="aboutUs">
+            <div class="dataStat">
+                <div class="dataStat-inner" data-reveal-stagger="60">
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="890">0</span>M</h3>
+                        <p>CARS FOR SALE</p>
+                    </div>
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="500">0</span>M</h3>
+                        <p>BRAND PARTNER</p>
+                    </div>
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="987">0</span>M</h3>
+                        <p>CARS SOLD</p>
+                    </div>
+                    <div class="stat-item" data-reveal="fade-up">
+                        <h3><span class="counter" data-target="698">0</span>M</h3>
+                        <p>VISITORS PER DAY</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-container">
+                <div class="about-card" data-reveal="fade-up">
+                    <div class="about-card__visual" data-parallax-card>
+                        <img src="../assets/carAbout/about1.webp" alt="Close-up of luxury car headlight" loading="lazy" decoding="async">
+                    </div>
+                    <div class="about-card__content">
+                        <span class="section-eyebrow">Heritage &amp; Trust</span>
+                        <h2>About Us</h2>
+                        <p>Welcome to Diamond Cut, where automotive excellence meets unparalleled luxury. We are a premier destination for discerning enthusiasts who demand the finest in high performance vehicles and bespoke craftsmanship.</p>
+                        <ul>
+                            <li>We are located in Indonesia since 1998 and have selected 105 branches throughout Indonesia.</li>
+                            <li>We have a license and official letter from the government to sell quality imported cars.</li>
+                            <li>We fix 4 out of 5 cars at the roadside.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="vmh-grid" data-reveal-stagger="75">
+                    <div class="vmh-card vision" data-reveal="fade-up">
+                        <h3>Vision</h3>
+                        <p>Leading in the luxury automotive market by consistently exceeding with offering an extraordinary selection of premium vehicles and deliver a personalized, customer-centric experience that sets new standards in the industry.</p>
+                    </div>
+                    <div class="vmh-card mission" data-reveal="fade-up">
+                        <h3>Mission</h3>
+                        <p>Curate a collection of the world’s most prestigious automobiles and provide a seamless, enjoyable purchasing process tailored to each individual’s needs.</p>
+                    </div>
+                    <div class="vmh-card history" data-reveal="fade-up">
+                        <h3>History</h3>
+                        <p>Established in 1998, DiamondCut Motors was founded on a passion for luxury and a commitment to excellence. Our journey started with a simple idea to provide car enthusiasts with access to the finest vehicles in the world.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="section-container">
+                <div class="gallery-header" data-reveal="fade-up">
+                    <span class="section-eyebrow">Visual Showcase</span>
+                    <h2>Inside Our Showroom</h2>
+                </div>
+                <div class="gallery" data-reveal="scale-in" aria-label="Featured luxury vehicles gallery">
+                    <div class="box box-1"><span class="box__caption">Grand Tourer</span></div>
+                    <div class="box box-2"><span class="box__caption">Track Precision</span></div>
+                    <div class="box box-3"><span class="box__caption">Bespoke Cabin</span></div>
+                    <div class="box box-4"><span class="box__caption">Iconic Silhouette</span></div>
+                    <div class="box box-5"><span class="box__caption">Modern Classic</span></div>
+                </div>
+                <div class="see-all-wrap" data-reveal="fade-up">
+                    <a href="showroom.html" class="see-all-link">See All Showroom Gallery &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="car-modal" id="carModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="carModalTitle">
+        <div class="car-modal__dialog">
+            <button type="button" class="car-modal__close" id="carModalClose" aria-label="Close vehicle preview">&times;</button>
+            <div class="car-modal__media">
+                <img id="carModalImg" src="../assets/logo.webp" alt="">
+            </div>
+            <div class="car-modal__body">
+                <span class="car-modal__tag" id="carModalTag">Featured</span>
+                <p class="car-modal__brand" id="carModalBrand"></p>
+                <h3 class="car-modal__title" id="carModalTitle"></h3>
+                <p class="car-modal__price" id="carModalPrice"></p>
+                <div class="car-modal__specs">
+                    <div class="car-modal__spec"><span>Category</span><strong id="carModalCategory">Featured</strong></div>
+                    <div class="car-modal__spec"><span>Inspection</span><strong>150-Point Certified</strong></div>
+                    <div class="car-modal__spec"><span>Availability</span><strong>In Showroom</strong></div>
+                </div>
+                <div class="car-modal__actions">
+                    <a href="showroom.html" class="car-modal__btn car-modal__btn--primary">View Showroom</a>
+                    <a href="register.html" class="car-modal__btn car-modal__btn--secondary">Book Test Drive</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container-footer">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../assets/logo.webp" alt="DiamondCut Motors Logo" class="footer-logo" loading="lazy" decoding="async">
+                    <p>Experience unparalleled luxury and performance with our meticulously crafted vehicles, designed to elevate every journey.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>company</h4>
+                    <ul>
+                        <li><a href="about.html">about us</a></li>
+                        <li><a href="cars.html">our services</a></li>
+                        <li><a href="showroom.html">showroom</a></li>
+                        <li><a href="register.html">membership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>get help</h4>
+                    <ul>
+                        <li><a href="about.html">FAQ</a></li>
+                        <li><a href="cars.html">shipping</a></li>
+                        <li><a href="cars.html">returns</a></li>
+                        <li><a href="register.html">order status</a></li>
+                        <li><a href="register.html">payment options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>follow us</h4>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="../assets/social/tiktok.webp" alt="TikTok" loading="lazy" decoding="async"></a>
+                        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><img src="../assets/social/x.webp" alt="X" loading="lazy" decoding="async"></a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="../assets/social/instagram.webp" alt="Instagram" loading="lazy" decoding="async"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2024 DiamondCut Motors.
+        </div>
+    </footer>
+
+    <script src="../js/shared/theme.js" defer></script>
+    <script src="../js/shared/animations.js" defer></script>
+    <script src="../js/shared/navbar.js" defer></script>
+    <script src="../js/shared/brands.js" defer></script>
+    <script src="../js/shared/counter.js" defer></script>
+    <script src="../js/pages/home.js" defer></script>
+</body>
+</html>
