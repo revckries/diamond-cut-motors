@@ -7,6 +7,12 @@
     <title>DiamondCut Motors</title>
     <link rel="icon" type="image/png" href="assets/logo.png">
     <script>
+        try {
+            if (localStorage.getItem('dcm-theme') === 'dark') {
+                document.documentElement.style.backgroundColor = '#0f1115';
+                document.documentElement.style.color = '#f3f4f6';
+            }
+        } catch (e) {}
         window.location.replace("html/home.html");
     </script>
 </head>

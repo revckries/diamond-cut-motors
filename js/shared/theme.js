@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const syncButtons = (theme) => {
         buttons.forEach((btn) => {
             const isActive = btn.getAttribute('data-theme-value') === theme;
-            btn.classList.toggle('is-active', isActive);
             btn.setAttribute('aria-pressed', String(isActive));
         });
     };

@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DiamondCut Motors — Showroom</title>
+    <title>DiamondCut Motors</title>
     <link rel="icon" type="image/png" href="../assets/logo.png">
     <link rel="preload" as="image" href="../assets/startPage/showroom.webp" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script>if(localStorage.getItem('dcm-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}</script>
+    <script>try{if(localStorage.getItem('dcm-theme')==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}</script>
     <link rel="stylesheet" href="../css/shared/base.css">
     <link rel="stylesheet" href="../css/shared/animations.css">
     <link rel="stylesheet" href="../css/shared/navbar.css">
@@ -35,12 +35,12 @@
                 <a href="home.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="cars.html">Cars Collection</a>
-                <a href="showroom.html">Showroom</a>
+                <a href="showroom.html" class="active" aria-current="page">Showroom</a>
             </nav>
 
             <div class="header-actions">
                 <div class="theme-switch" role="group" aria-label="Color theme">
-                    <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                    <button type="button" class="theme-switch__btn" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
                         <span>Light</span>
                     </button>
@@ -66,12 +66,12 @@
             <li><a href="home.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="cars.html">Cars Collection</a></li>
-            <li><a href="showroom.html">Showroom</a></li>
+            <li><a href="showroom.html" class="active" aria-current="page">Showroom</a></li>
         </ul>
         <div class="nav-drawer__theme">
             <span class="nav-drawer__theme-label">Appearance</span>
             <div class="theme-switch theme-switch--surface" role="group" aria-label="Color theme">
-                <button type="button" class="theme-switch__btn is-active" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
+                <button type="button" class="theme-switch__btn" data-theme-value="light" aria-label="Light mode" aria-pressed="true">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
                     <span>Light</span>
                 </button>

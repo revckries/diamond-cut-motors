@@ -188,7 +188,8 @@ html[data-theme="dark"] .site-header.menu-open .brand-lockup__logo {
     flex-shrink: 0;
 }
 
-.theme-switch__btn.is-active {
+html:not([data-theme="dark"]) .theme-switch__btn[data-theme-value="light"],
+html[data-theme="dark"] .theme-switch__btn[data-theme-value="dark"] {
     background-color: #ffffff;
     color: #16181c;
 }
@@ -206,9 +207,12 @@ html[data-theme="dark"] .site-header.menu-open .brand-lockup__logo {
     color: var(--color-muted);
 }
 
-.site-header.scrolled .theme-switch__btn.is-active,
-.site-header.menu-open .theme-switch__btn.is-active,
-.theme-switch--surface .theme-switch__btn.is-active {
+html:not([data-theme="dark"]) .site-header.scrolled .theme-switch__btn[data-theme-value="light"],
+html[data-theme="dark"] .site-header.scrolled .theme-switch__btn[data-theme-value="dark"],
+html:not([data-theme="dark"]) .site-header.menu-open .theme-switch__btn[data-theme-value="light"],
+html[data-theme="dark"] .site-header.menu-open .theme-switch__btn[data-theme-value="dark"],
+html:not([data-theme="dark"]) .theme-switch--surface .theme-switch__btn[data-theme-value="light"],
+html[data-theme="dark"] .theme-switch--surface .theme-switch__btn[data-theme-value="dark"] {
     background-color: var(--color-ink);
     color: var(--color-ink-contrast);
 }
